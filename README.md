@@ -9,7 +9,7 @@ I enjoy building web applications, exploring new technologies, and understanding
 
 - **Languages:** C, Python, JavaScript
 - **Frontend:** React.js, Next.js, HTML, CSS, Tailwind CSS
-- **Backend:** FastAPI, Node.js, Express.js, REST APIs
+- **Backend:** FastAPI, REST APIs
 - **Databases:** MongoDB, PostgreSQL
 - **Tools:** Git, GitHub, VS Code, Vercel, Render
 - **AI Tools:** Claude, ChatGPT

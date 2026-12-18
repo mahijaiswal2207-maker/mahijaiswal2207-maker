@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**mahijaiswal2207-maker/mahijaiswal2207-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mahi Jaiswal 👋
 
-Here are some ideas to get you started:
+I'm a B.Tech Information Technology student at SGSITS, Indore, interested in Software Development and AI Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building web applications, exploring new technologies, and understanding how software systems work.
+
+### 💻 Tech Stack
+
+- **Languages:** C, Python, JavaScript
+- **Frontend:** React.js, Next.js, HTML, CSS, Tailwind CSS
+- **Backend:** FastAPI, Node.js, Express.js, REST APIs
+- **Databases:** MongoDB, PostgreSQL
+- **Tools:** Git, GitHub, VS Code, Vercel, Render
+- **AI Tools:** Claude, ChatGPT
+
+### 🚀 Featured Projects
+
+- **[Around the Pages](https://github.com/mahijaiswal2207-maker/around-the-pages)** – A full-stack book club management platform.
+- **[Campus Bazaar](https://github.com/mahijaiswal2207-maker/campus-marketplace)** – A campus marketplace for buying and selling second-hand products.
+- **[Team GS Racers](https://github.com/mahijaiswal2207-maker/team-gsracers-website)** – Official team website showcasing achievements, vehicles and team activities.
+
+### 🔗 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/mahi-jaiswal-5374b3363/)
+- [GitHub](https://github.com/mahijaiswal2207-maker)
